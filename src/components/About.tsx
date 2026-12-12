@@ -22,7 +22,7 @@ export default function About() {
       </div>
 
       <div className="mx-auto mt-20 max-w-lg">
-        <div className="relative w-full rounded-lg bg-blue-100 p-4 ps-20 md:h-64 md:ps-48">
+        <div className="relative w-full rounded-lg bg-blue-100 p-4 ps-20 md:h-72 md:ps-52">
           <div className="relative h-full w-full rounded-lg bg-gray-50 p-4">
             <p className="font-handwriting text-lg font-bold">Olá,</p>
             <p>
@@ -96,7 +96,7 @@ export default function About() {
               </tbody>
             </table>
           </div>
-          <div className="absolute -left-2 -top-4 h-24 w-20 rounded-lg bg-gray-600 bg-[url(https://i.ibb.co/sVtXrvz/Perfil-fundo-azul.png)] bg-cover bg-center md:-left-12 md:-top-12 md:h-72 md:w-56"></div>
+          <div className="absolute -left-2 md:top-0 h-24 w-20 rounded-lg bg-gray-600 bg-[url(https://i.ibb.co/sVtXrvz/Perfil-fundo-azul.png)] bg-cover bg-center md:-left-12 md:-top-12 md:h-72 md:w-56"></div>
         </div>
       </div>
     </section>
