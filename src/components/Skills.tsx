@@ -3,19 +3,13 @@ import { HiAcademicCap, HiCodeBracketSquare } from "react-icons/hi2"
 export default function Skills() {
   const educations = [
     {
-      name: "Ciência da Computação | Descomplica Faculdade Digital",
+      name: "Bacharelado em Administração de Empresas | Centro Universitário Unicarioca",
     },
     {
-      name: "Curso de Desenvolvimento Back End | Alura ONE",
+      name: "Bacharelado em Ciência da Computação | Centro Universitário União das Américas Descomplica",
     },
     {
-      name: "Curso de Desenvolvimento Full Stack | Recode Pro",
-    },
-    {
-      name: "Curso de Desenvolvimento Web Full Stack | Dev Samurai",
-    },
-    {
-      name: "Curso de Desenvolvimento Mobile | Dev Samurai",
+      name: "Pós-Graduação em Controladoria & Finanças | Centro Universitário União das Américas Descomplica",
     },
     {
       name: "Curso de Power BI Avançado | Udemy",
@@ -27,10 +21,7 @@ export default function Skills() {
       name: "Curso de Pacote Office | Escola Virtual Bradesco",
     },
     {
-      name: "Curso de Java Completo + POO + Banco de Dados + Git | Udemy",
-    },
-    {
-      name: "Curso de Google Data Analytics | Coursera",
+      name: "Curso Formação Cientista de Dados | Udemy",
     },
     {
       name: "Curso de Sistema SAP Completo | Udemy",
@@ -39,41 +30,6 @@ export default function Skills() {
   ]
 
   const skills = [
-    {
-      name: "HTML5/CSS3",
-      icon: "images/html.svg",
-      level: 80,
-    },
-    {
-      name: "JavaScript",
-      icon: "images/javascript.svg",
-      level: 75,
-    },
-    {
-      name: "TypeScript",
-      icon: "images/typescript-svgrepo-com.svg",
-      level: 50,
-    },
-    {
-      name: "React.js",
-      icon: "images/react.svg",
-      level: 65,
-    },
-    {
-      name: "Angular",
-      icon: "images/angular-svgrepo-com.svg",
-      level: 25,
-    },
-    {
-      name: "Node.js",
-      icon: "images/nodejs.svg",
-      level: 55,
-    },
-    {
-      name: "Java",
-      icon: "images/java-svgrepo-com.svg",
-      level: 85,
-    },
     {
       name: "SQL",
       icon: "images/sql-database-sql-azure-svgrepo-com.svg",
