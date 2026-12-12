@@ -31,14 +31,19 @@ export default function Skills() {
 
   const skills = [
     {
+      name: "Python",
+      icon: "images/python-svgrepo-com.svg",
+      level: 60,
+    },
+    {
       name: "SQL",
       icon: "images/sql-database-sql-azure-svgrepo-com.svg",
-      level: 75,
+      level: 70,
     },
     {
       name: "Power BI",
       icon: "images/icons8-power-bi.svg",
-      level: 90,
+      level: 50,
     },
     {
       name: "Excel",
@@ -55,7 +60,7 @@ export default function Skills() {
     {
       name: "Sistema SAP",
       icon: "images/icons8-sap.svg",
-      level: 65,
+      level: 40,
     },
   ]
 
@@ -72,8 +77,8 @@ export default function Skills() {
             </span>
           </h2>
           <p className="relative text-sm text-gray-700">
-            Full-Stack | Data Analytics | HTML5/CSS3 | React.js | Node.js | TypeScript
-            | JavaScript | Java | SQL | Excel Avançado | Power BI Avançado | Pacote Office | Sistema SAP
+            Controladoria & Finanças | Análise de Dados | SQL | Excel Avançado | Power BI | Modelagem Finaceira
+            | Python | Processos | Sistema SAP
           </p>
           <div className="absolute left-1/2 top-3 z-0 h-10 w-10 rounded-lg bg-blue-400/10" />
         </div>
