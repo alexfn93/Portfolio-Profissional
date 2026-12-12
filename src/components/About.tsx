@@ -1,5 +1,8 @@
-const anoNascimento = 1993;
-const idade = new Date().getFullYear() - anoNascimento;
+//const anoNascimento = 1993;
+//const idade = new Date().getFullYear() - anoNascimento;
+
+//const formação = `Bacharel em Ciências da Computação (2023 - 2026) e Pós-Graduação em Controladoria e Finanças (2023 - 2024)`;
+const foco = "Análise de Dados, Controladoria e Finanças";
 
 export default function About() {
   return (
@@ -10,11 +13,10 @@ export default function About() {
           <span className="font-handwriting text-4xl">Mim</span>
         </h2>
         <p className="relative text-sm text-gray-600">
-          Olá! Sou Alex, um desenvolvedor Full Stack e Data Analytics com muita paixão pela tecnologia. Estou constantemente aprendendo 
-          e buscando oportunidades para aprimorar minhas habilidades. Adoro enfrentar desafios e colaborar em equipe. 
-          Estou em busca de projetos reais para aplicar meu conhecimento e contribuir para o sucesso.
+          Olá! Sou Alex Fernandes Nunes, graduado em Ciências da Computação e pós-graduando em Controladoria e Finanças. Minha trajetória une experiência prática em gestão de equipes, rotinas administrativas e eficiência operacional com análise de dados e controle financeiro.
 
-          Se precisar de mais informações ou tiver alguma outra pergunta, estou aqui para ajudar.
+          Ao longo da minha atuação, estruturei processos, acompanhei indicadores de desempenho (KPIs), organizei fluxos operacionais e trabalhei na melhoria de margens e resultados. Hoje, aplico o racícionio lógico da computação junto às ferramentas de controladoria para transformar dados dispersos em diagnósticos claros, precificação estratégica e suporte seguro à tomada de decisão.
+  
         </p>
         <div className="absolute left-1/2 top-3 z-0 h-10 w-10 rounded-lg bg-blue-100/40" />
       </div>
@@ -34,9 +36,9 @@ export default function About() {
               <tbody>
                 <tr>
                   <td className="font-headline font-bold uppercase text-blue-900">
-                    Idade:
+                    Foco:
                   </td>
-                  <td>{idade}</td>
+                  <td>{foco}</td>
                 </tr>
                 <tr>
                   <td className="font-headline font-bold uppercase text-blue-900">
@@ -48,7 +50,7 @@ export default function About() {
                       target="_blank"
                       className="underline hover:text-blue-800"
                     >
-                      +55 21 97962-4409
+                      +55 21 99919-5737
                     </a>
                   </td>
                 </tr>
