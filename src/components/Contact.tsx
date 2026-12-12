@@ -25,7 +25,7 @@ export default function Contact() {
         "service_3bckwip",
         "template_7ly23ph",
         form.current,
-        "l2gwX8mtumb0xJSDO"
+        "cprQU_eoKfERiCSXM"
       )
       .then(
         () => {
@@ -43,7 +43,7 @@ export default function Contact() {
   const contacts = [
     {
       name: "WhatsApp",
-      description: "+55 21 97962-4409",
+      description: "+55 21 99919-5737",
       link: "https://contate.me/alexfullstackdev",
       icon: <FaWhatsapp className="h-10 w-10" />,
     },
