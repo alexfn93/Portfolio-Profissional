@@ -39,7 +39,7 @@ export default function Hero() {
               </a>
               <span className="italic text-gray-500">ou</span>
               <a
-                href="https://drive.google.com/file/d/1yfP_M7EMUCKHp3o-QLO0BoXWvFmX4Bd8/view?usp=sharing"
+                href="https://drive.google.com/file/d/1r0-IlIrnh4QaL4WOnbFu4dBIZR3-jBAD/view?usp=drive_link"
                 target="_blank"
                 className="button flex items-center gap-2 text-gray-600 hover:text-gray-900"
               >
