@@ -32,7 +32,7 @@ export default function Skills() {
   const skills = [
     {
       name: "Python",
-      icon: "images/python-svgrepo-com.svg",
+      icon: `${import.meta.env.BASE_URL}images/python-svgrepo-com.svg`,
       level: 60,
     },
     {
