@@ -11,33 +11,37 @@ export default function Services() {
     {
       title: "Controladoria & Finanças",
       description:
-        "Análise de custos, formação de preço, controle de margens de lucro, conciliação e apoio ao fechamento gerencial.",
-      icon: <HiComputerDesktop className="h-12 w-12" />,
+        "Análise de custos, formação de preço, controle de margens, conciliação e fechamento gerencial.",
+      icon: <HiComputerDesktop className="h-10 w-10" />,
     },
     {
       title: "Análise de Dados & BI",
-      description: "Tratamento e cruzamento de bases, indicadores de desempenho (KPIs) e dashboards claros com Excel avançado e Power BI.",
-      icon: <HiCommandLine className="h-12 w-12" />,
+      description:
+        "Tratamento e cruzamento de bases, KPIs e dashboards com Excel avançado e Power BI.",
+      icon: <HiCommandLine className="h-10 w-10" />,
     },
     {
       title: "Processos & Operações",
-      description: "Mapeamento de fluxos, padronização de rotinas administrativas, redução de gargalos e organização de atendimento/backoffice.",
-      icon: <HiDevicePhoneMobile className="h-12 w-12" />,
+      description:
+        "Mapeamento de fluxos, padronização de rotinas, redução de gargalos e organização de backoffice.",
+      icon: <HiDevicePhoneMobile className="h-10 w-10" />,
     },
     {
-      title: "Automação & Tecnologia",
-      description: "Uso de scripts, bancos de dados e ferramentas digitais para eliminar tarefas manuais repetitivas e ganhar produtividade.",
-      icon: <HiCloud className="h-12 w-12" />,
+      title: "Automação & Tech",
+      description:
+        "Scripts, bancos de dados e ferramentas digitais para eliminar tarefas manuais e ganhar escala.",
+      icon: <HiCloud className="h-10 w-10" />,
     },
     {
       title: "Sistemas & ERP",
-      description: "Vivência com rotinas administrativas em sistemas corporativos, cadastros, faturamento e suporte operacional integrado.",
-      icon: <HiOutlineGlobeEuropeAfrica className="h-12 w-12" />,
+      description:
+        "Rotinas em sistemas corporativos, cadastros, faturamento e suporte operacional integrado.",
+      icon: <HiOutlineGlobeEuropeAfrica className="h-10 w-10" />,
     },
   ]
 
   return (
-    <section className="container mx-auto my-12 max-w-4xl p-4">
+    <section className="container mx-auto my-12 max-w-5xl p-4">
       <div className="p-4 text-center">
         <p className="text-sm font-semibold uppercase text-blue-600">
           O que eu entrego na prática
@@ -46,20 +50,24 @@ export default function Services() {
           <span className="mr-2 font-headline text-3xl">Áreas</span>
           <span className="font-handwriting text-4xl">de Atuação</span>
         </h2>
-        <p className=" text-sm text-gray-600">
+        <p className="mx-auto max-w-2xl text-sm text-gray-600">
           Atuação orientada a dados, eficiência operacional e controle financeiro — conectando análise de processos, planilhas estratégicas e tecnologia para apoiar decisões.
         </p>
       </div>
 
-      <div className="mt-6 flex flex-col gap-2 md:flex-row">
+      <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {services.map((service, index) => (
           <div
-            className="basis-1/3 rounded-lg bg-blue-700 p-4 text-white"
+            className="flex h-full flex-col rounded-lg bg-blue-700 p-4 text-white"
             key={`service-${index}`}
           >
-            <div className="mb-2">{service.icon}</div>
-            <h3 className="text-xl font-bold">{service.title}</h3>
-            <p className="text-sm">{service.description}</p>
+            <div className="mb-3">{service.icon}</div>
+            <h3 className="mb-2 flex min-h-[3rem] items-start text-lg font-bold leading-snug">
+              {service.title}
+            </h3>
+            <p className="text-sm leading-relaxed text-blue-50">
+              {service.description}
+            </p>
           </div>
         ))}
       </div>
